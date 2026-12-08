@@ -1,0 +1,9 @@
+{
+  "finding": "40/40 completed across eight cells. HE 18, MX 10, OT 11, T1 1. Descriptive pilot.",
+  "manuscripts": "ASI p. 7",
+  "models": "gemini-3-flash-preview",
+  "source": "https://github.com/theonlypal/gemini3-crossscript-prerequisite-replication/tree/65bb67b9b535282345e0f73bae95bcee55f2ed5c",
+  "source_commit": "65bb67b9b535282345e0f73bae95bcee55f2ed5c",
+  "title": "gemini-3-flash-preview cross-script prerequisite pilot evidence",
+  "visibility": "public"
+}

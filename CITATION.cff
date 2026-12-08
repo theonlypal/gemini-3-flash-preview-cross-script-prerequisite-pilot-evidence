@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this evidence release with its version and commit."
+title: "gemini-3-flash-preview cross-script prerequisite pilot evidence"
+authors:
+  - family-names: Pal
+    given-names: Sharthok Rayan
+repository-code: https://github.com/theonlypal/gemini-3-flash-preview-cross-script-prerequisite-pilot-evidence
+version: 1.0.0
+date-released: 2026-12-08
+type: dataset
